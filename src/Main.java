@@ -4,7 +4,7 @@ public class Main {
 
         System.out.println("version inicial del proyecto");
         System.out.println("Funcionalidad de login implementada");
-
+        System.out.println("Funcionalidad de registroimplementada");
 
     }
 }
